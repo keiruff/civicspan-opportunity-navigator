@@ -1,0 +1,11 @@
+{
+ "brand":"CivicSpan Opportunity Navigator",
+ "networks":[{"name":"civicspan_navigator","front_man":"navigator","hocon":"./civicspan_navigator.network.json","description":"Read-only public procurement opportunity analysis, readiness review, and bid planning with a human decision.","tags":["procurement","small-business","public-sector","social-good"],"sample_queries":["Read my selected opportunity and identify the main gaps.","Compare my profile to the demo listings.","Create a bid preparation checklist from this solicitation."]}],
+ "llm_router":{"base_url":"https://api.otari.ai/api/v1","mock":false,"byok_router":"https://api.otari.ai/api/v1"},
+ "allowed_peers":[],
+ "peer_policy":{"mode":"closed","deny_origins":[],"note":"No external peer is configured in this release. Visitor-approved links can be added through compatible runtime policy."},
+ "theme":{"primary":"#146c62"},
+ "linking":{"protocol":"nsdeploy-link/v1","exports":[{"network":"civicspan_navigator","front_man":"navigator","aliases":["civicspan_navigator"],"url":"civicspan_navigator"}],"imports":[],"link_updates":{"mode":"browser-local"}},
+ "deployment":{"mode":"static","self_contained_runtime":true,"browser_mock":false,"direct_byok":true,"direct_mcp_requires_cors":true,"public_mcp_facade":false},
+ "actions":{"version":1,"module":"./site-actions.js","agentTools":["read_workspace","read_opportunity"]}
+}

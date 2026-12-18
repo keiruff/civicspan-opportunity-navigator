@@ -1,0 +1,1 @@
+{"headers":[{"source":"/agent-manifest.json","headers":[{"key":"Access-Control-Allow-Origin","value":"*"}]},{"source":"/civicspan_navigator.network.json","headers":[{"key":"Access-Control-Allow-Origin","value":"*"}]},{"source":"/links.json","headers":[{"key":"Access-Control-Allow-Origin","value":"*"}]}]}
