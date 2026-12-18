@@ -1,1 +1,10 @@
-{"name":"civicspan-opportunity-navigator","version":"0.1.0","type":"module","private":true,"scripts":{"test":"node --test test.mjs","start":"node server.mjs"}}
+{
+  "name": "civicspan-opportunity-navigator",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test.mjs agent-integration.test.mjs",
+    "start": "node server.mjs"
+  }
+}
